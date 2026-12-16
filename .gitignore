@@ -1,0 +1,23 @@
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.*
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build files
+dist/
+build/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
